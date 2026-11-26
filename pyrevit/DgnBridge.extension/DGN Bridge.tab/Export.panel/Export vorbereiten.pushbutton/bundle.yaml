@@ -1,0 +1,8 @@
+title: "Export\nvorbereiten"
+tooltip: Erstellt ein Pruefpaket aus einer 3D-Ansicht mit Parametern, Connectoren und Vorschaugeometrie. Erstellt noch keine DGN.
+author: IGF
+context: doc-project
+min_revit_version: 2026
+max_revit_version: 2026
+engine:
+  clean: true

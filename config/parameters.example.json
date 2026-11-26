@@ -1,0 +1,21 @@
+{
+  "description": "Optional selector examples for scripted runs. The ribbon discovers actual parameters in the chosen view.",
+  "parameters": [
+    {
+      "key": "instance:builtin:-1001203",
+      "name": "Kennzeichen / Mark",
+      "scope": "instance",
+      "kind": "builtin",
+      "value": "-1001203",
+      "document_key": null
+    },
+    {
+      "key": "instance:name:Anlagenkennzeichen",
+      "name": "Anlagenkennzeichen",
+      "scope": "instance",
+      "kind": "name",
+      "value": "Anlagenkennzeichen",
+      "document_key": null
+    }
+  ]
+}

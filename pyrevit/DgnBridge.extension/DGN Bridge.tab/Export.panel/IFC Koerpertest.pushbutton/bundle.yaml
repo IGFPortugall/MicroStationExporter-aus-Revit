@@ -1,0 +1,8 @@
+title: "IFC\nKörpertest"
+tooltip: Prueft bis zu acht Bauteile aus der aktuellen 3D-Ansicht mit Links, Parametern und Connectoren ueber IFC4. Temporaere Exportobjekte werden zurueckgesetzt. Ein Bericht trennt echte IFC-Koerper vom DGN-Solid-Nachweis.
+author: IGF
+context: active-3d-view
+min_revit_version: 2026
+max_revit_version: 2026
+engine:
+  clean: true

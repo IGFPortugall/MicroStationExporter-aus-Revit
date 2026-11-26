@@ -221,3 +221,26 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local preparation packages and validation artifacts
+exports/
+.test-tmp/
+dgnprep_*/
+*.partial/
+*.rvt
+*.ifc
+*.dgn
+
+# Keep the extension source despite the generic Python lib/ rule.
+!pyrevit/DgnBridge.extension/lib/
+!pyrevit/DgnBridge.extension/lib/dgnbridge/
+!pyrevit/DgnBridge.extension/lib/dgnbridge/*.py
+!pyrevit/DgnBridge.extension/lib/dgnbridge/*.xaml
+!assets/seed3d.dgn
+!assets/seed_v7_3d.dgn
+!tests/fixtures/bentley/Solidmodeling.dgn
+.cadkit-venv/
+.dgnbridge-work/
+*.dgn.report.json
+*.worker.json
+*.partial

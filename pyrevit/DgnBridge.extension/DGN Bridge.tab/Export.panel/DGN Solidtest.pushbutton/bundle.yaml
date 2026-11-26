@@ -1,0 +1,7 @@
+title: "DGN\nSolidtest"
+tooltip: Erzeugt experimentelle native DGN-V7-Koerper aus Kontrollfaellen und optional einem vorhandenen IFC-Testpaket. Prueft Volumen, Hohlraeume und Drehsinn. Kein fertiger Kundenexport; CARF-Abnahme steht aus.
+author: IGF
+min_revit_version: 2026
+max_revit_version: 2026
+engine:
+  clean: true

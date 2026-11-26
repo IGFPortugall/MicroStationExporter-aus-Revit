@@ -1,0 +1,8 @@
+title: "DGN\nexportieren"
+tooltip: Eigene Exportoberflaeche fuer 3D-Ansicht, Parametersuche und Ausgabeort. Exportiert Flaechen, direkte RVT-Links, Attribute und Connector-Daten als DGN V8. Noch keine nativen Solids oder CARF-Anschluesse. Der IFC-Koerpertest bleibt separat.
+author: IGF
+context: doc-project
+min_revit_version: 2026
+max_revit_version: 2026
+engine:
+  clean: true

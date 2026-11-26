@@ -1,0 +1,3 @@
+-r requirements-dgn.txt
+ifcopenshell==0.9.0.post1
+cadquery-ocp-novtk==8.0.1.1.0
